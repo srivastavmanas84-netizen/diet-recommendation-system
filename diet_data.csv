@@ -1,0 +1,82 @@
+bmi_category,goal,food_type,gender,lifestyle,day,breakfast_time,breakfast,breakfast_qty,lunch_time,lunch,lunch_qty,dinner_time,dinner,dinner_qty,exercise,exercise_time
+
+# -------- UNDERWEIGHT (GAIN) --------
+Underweight,gain,veg,male,regular,Monday,8:00 AM,Milk + banana + nuts,High,1:00 PM,Rice + dal + ghee,High,8:00 PM,Chapati + paneer,Medium,Light strength training,20 min
+Underweight,gain,veg,male,regular,Tuesday,8:00 AM,Peanut butter toast + milk,High,1:00 PM,Vegetable pulao + curd,High,8:00 PM,Chapati + vegetables,Medium,Bodyweight workout,20 min
+Underweight,gain,veg,male,regular,Wednesday,8:00 AM,Oats + dry fruits,High,1:00 PM,Rice + rajma,High,8:00 PM,Paneer curry + roti,Medium,Stretching + yoga,20 min
+Underweight,gain,veg,male,regular,Thursday,8:00 AM,Smoothie + nuts,High,1:00 PM,Khichdi + ghee,High,8:00 PM,Vegetable curry + roti,Medium,Light cardio,25 min
+Underweight,gain,veg,male,regular,Friday,8:00 AM,Milk + dates + almonds,High,1:00 PM,Rice + dal + paneer,High,8:00 PM,Chapati + sabzi,Medium,Resistance bands,25 min
+Underweight,gain,veg,male,regular,Saturday,8:30 AM,Poha + peanuts,High,1:30 PM,Vegetable biryani + curd,High,8:30 PM,Paneer bhurji + roti,Medium,Full body workout,30 min
+Underweight,gain,veg,male,regular,Sunday,9:00 AM,Paratha + curd,High,2:00 PM,Rice + chole,High,8:30 PM,Light sabzi + roti,Medium,Active rest / walk,20 min
+
+# -------- NORMAL (MAINTAIN) --------
+Normal,maintain,veg,male,regular,Monday,8:00 AM,Oats + fruits,Medium,1:00 PM,Rice + dal,Medium,8:00 PM,Chapati + sabzi,Medium,Brisk walking,30 min
+Normal,maintain,veg,male,regular,Tuesday,8:00 AM,Idli + sambar,Medium,1:00 PM,Vegetable rice,Medium,8:00 PM,Chapati + curd,Medium,Yoga,30 min
+Normal,maintain,veg,male,regular,Wednesday,8:00 AM,Poha + peanuts,Medium,1:00 PM,Rajma + rice,Medium,8:00 PM,Vegetable curry + roti,Medium,Cycling,30 min
+Normal,maintain,veg,male,regular,Thursday,8:00 AM,Smoothie bowl,Medium,1:00 PM,Khichdi + curd,Medium,8:00 PM,Chapati + vegetables,Medium,Walking,35 min
+Normal,maintain,veg,male,regular,Friday,8:00 AM,Omelette substitute (paneer bhurji),Medium,1:00 PM,Rice + dal,Medium,8:00 PM,Sabzi + roti,Medium,Yoga,30 min
+Normal,maintain,veg,male,regular,Saturday,9:00 AM,Upma,Medium,2:00 PM,Vegetable pulao,Medium,8:30 PM,Light dinner,Medium,Outdoor sports,40 min
+Normal,maintain,veg,male,regular,Sunday,9:30 AM,Dosa + chutney,Medium,2:30 PM,Home thali,Medium,8:30 PM,Soup + toast,Medium,Leisure walk,30 min
+
+# -------- OVERWEIGHT (LOSS) --------
+Overweight,loss,veg,male,regular,Monday,7:30 AM,Fruits + nuts,Low,12:30 PM,Salad + dal,Medium,7:30 PM,Boiled vegetables,Low,Fast walking,40 min
+Overweight,loss,veg,male,regular,Tuesday,7:30 AM,Oats + seeds,Low,12:30 PM,Vegetable soup,Medium,7:30 PM,Grilled vegetables,Low,Jogging,45 min
+Overweight,loss,veg,male,regular,Wednesday,7:00 AM,Smoothie (no sugar),Low,12:00 PM,Salad + paneer,Medium,7:00 PM,Vegetable soup,Low,Cycling,45 min
+Overweight,loss,veg,male,regular,Thursday,7:30 AM,Green tea + fruits,Low,12:30 PM,Khichdi (light),Medium,7:30 PM,Steamed vegetables,Low,Yoga + cardio,40 min
+Overweight,loss,veg,male,regular,Friday,7:00 AM,Fruit bowl,Low,12:00 PM,Salad + dal,Medium,7:00 PM,Soup,Low,Brisk walk,45 min
+Overweight,loss,veg,male,regular,Saturday,8:00 AM,Oats porridge,Low,1:00 PM,Vegetable curry,Medium,8:00 PM,Light dinner,Low,Swimming,45 min
+Overweight,loss,veg,male,regular,Sunday,8:30 AM,Idli (2),Low,1:30 PM,Simple veg meal,Medium,8:00 PM,Soup + salad,Low,Active rest,30 min
+
+# -------- OBESE (LOSS) --------
+Obese,loss,veg,male,regular,Monday,7:00 AM,Green tea + fruit,Low,12:00 PM,Salad + dal,Low,7:00 PM,Vegetable soup,Low,Walking,45 min
+Obese,loss,veg,male,regular,Tuesday,7:00 AM,Fruit bowl,Low,12:00 PM,Boiled vegetables,Low,7:00 PM,Soup,Low,Yoga,40 min
+Obese,loss,veg,male,regular,Wednesday,7:00 AM,Oats (small),Low,12:00 PM,Salad + paneer,Low,7:00 PM,Vegetable soup,Low,Slow cardio,45 min
+Obese,loss,veg,male,regular,Thursday,7:00 AM,Smoothie,Low,12:00 PM,Light khichdi,Low,7:00 PM,Soup,Low,Stretching,40 min
+Obese,loss,veg,male,regular,Friday,7:00 AM,Fruits,Low,12:00 PM,Salad,Low,7:00 PM,Vegetable soup,Low,Walking,45 min
+Obese,loss,veg,male,regular,Saturday,8:00 AM,Idli (1),Low,1:00 PM,Light veg meal,Low,8:00 PM,Soup,Low,Yoga,40 min
+Obese,loss,veg,male,regular,Sunday,8:30 AM,Poha (small),Low,1:30 PM,Simple veg meal,Low,8:00 PM,Soup,Low,Leisure walk,30 min
+
+# -------- NORMAL (MAINTAIN) NON-VEG MALE --------
+Normal,maintain,non-veg,male,regular,Monday,8:00 AM,Egg omelette + toast,Medium,1:00 PM,Chicken curry + rice,Medium,8:00 PM,Grilled chicken + vegetables,Medium,Brisk walking,35 min
+Normal,maintain,non-veg,male,regular,Tuesday,8:00 AM,Boiled eggs + fruit,Medium,1:00 PM,Fish curry + rice,Medium,8:00 PM,Chicken stir fry,Medium,Cycling,35 min
+Normal,maintain,non-veg,male,regular,Wednesday,8:00 AM,Egg bhurji + roti,Medium,1:00 PM,Chicken biryani (controlled),Medium,8:00 PM,Grilled fish,Medium,Jogging,40 min
+Normal,maintain,non-veg,male,regular,Thursday,8:00 AM,Omelette + vegetables,Medium,1:00 PM,Chicken dal rice,Medium,8:00 PM,Boiled eggs + salad,Medium,Walking,30 min
+Normal,maintain,non-veg,male,regular,Friday,8:00 AM,Egg sandwich,Medium,1:00 PM,Fish + rice,Medium,8:00 PM,Chicken soup,Medium,Yoga,30 min
+Normal,maintain,non-veg,male,regular,Saturday,9:00 AM,Masala omelette,Medium,2:00 PM,Chicken pulao,Medium,8:30 PM,Grilled chicken salad,Medium,Outdoor sports,40 min
+Normal,maintain,non-veg,male,regular,Sunday,9:30 AM,Boiled eggs + toast,Medium,2:30 PM,Home-style chicken meal,Medium,8:30 PM,Light fish curry,Medium,Leisure walk,30 min
+
+# -------- OVERWEIGHT (LOSS) VEGAN MALE --------
+Overweight,loss,vegan,male,regular,Monday,7:00 AM,Fruit bowl + green tea,Low,12:00 PM,Lentil salad,Medium,7:00 PM,Vegetable soup,Low,Fast walking,40 min
+Overweight,loss,vegan,male,regular,Tuesday,7:00 AM,Smoothie (no sugar),Low,12:00 PM,Chickpea salad,Medium,7:00 PM,Steamed vegetables,Low,Cycling,45 min
+Overweight,loss,vegan,male,regular,Wednesday,7:00 AM,Soaked nuts + fruit,Low,12:00 PM,Tofu stir fry,Medium,7:00 PM,Vegetable broth,Low,Jogging,45 min
+Overweight,loss,vegan,male,regular,Thursday,7:00 AM,Oats with seeds,Low,12:00 PM,Lentil soup,Medium,7:00 PM,Vegetable curry (light),Low,Yoga + cardio,40 min
+Overweight,loss,vegan,male,regular,Friday,7:00 AM,Fruit plate,Low,12:00 PM,Bean salad,Medium,7:00 PM,Soup,Low,Brisk walk,45 min
+Overweight,loss,vegan,male,regular,Saturday,8:00 AM,Smoothie bowl,Low,1:00 PM,Vegetable quinoa,Medium,8:00 PM,Steamed vegetables,Low,Swimming,45 min
+Overweight,loss,vegan,male,regular,Sunday,8:30 AM,Fruits + seeds,Low,1:30 PM,Simple vegan meal,Medium,8:00 PM,Soup + salad,Low,Active rest,30 min
+
+# -------- NORMAL (MAINTAIN) VEG FEMALE --------
+Normal,maintain,veg,female,regular,Monday,8:00 AM,Oats + fruits,Medium,1:00 PM,Rice + dal,Medium,8:00 PM,Chapati + sabzi,Medium,Yoga,30 min
+Normal,maintain,veg,female,regular,Tuesday,8:00 AM,Idli + sambar,Medium,1:00 PM,Vegetable rice,Medium,8:00 PM,Chapati + curd,Medium,Walking,30 min
+Normal,maintain,veg,female,regular,Wednesday,8:00 AM,Poha + peanuts,Medium,1:00 PM,Rajma + rice,Medium,8:00 PM,Vegetable curry + roti,Medium,Cycling,35 min
+Normal,maintain,veg,female,regular,Thursday,8:00 AM,Smoothie bowl,Medium,1:00 PM,Khichdi + curd,Medium,8:00 PM,Chapati + vegetables,Medium,Yoga,30 min
+Normal,maintain,veg,female,regular,Friday,8:00 AM,Upma,Medium,1:00 PM,Rice + dal,Medium,8:00 PM,Sabzi + roti,Medium,Walking,35 min
+Normal,maintain,veg,female,regular,Saturday,9:00 AM,Dosa + chutney,Medium,2:00 PM,Vegetable pulao,Medium,8:30 PM,Light dinner,Medium,Outdoor yoga,40 min
+Normal,maintain,veg,female,regular,Sunday,9:30 AM,Paratha + curd,Medium,2:30 PM,Home thali,Medium,8:30 PM,Soup + toast,Medium,Leisure walk,30 min
+
+# -------- UNDERWEIGHT (MAINTAIN) VEG STUDENT --------
+Underweight,maintain,veg,male,student,Monday,8:00 AM,Milk + banana,Medium,1:00 PM,Rice + dal,Medium,8:00 PM,Chapati + sabzi,Medium,Light walking,20 min
+Underweight,maintain,veg,male,student,Tuesday,8:00 AM,Oats + fruits,Medium,1:00 PM,Vegetable rice,Medium,8:00 PM,Chapati + vegetables,Medium,Stretching,20 min
+Underweight,maintain,veg,male,student,Wednesday,8:00 AM,Poha + peanuts,Medium,1:00 PM,Rajma + rice,Medium,8:00 PM,Sabzi + roti,Medium,Walking,25 min
+Underweight,maintain,veg,male,student,Thursday,8:00 AM,Smoothie,Medium,1:00 PM,Khichdi + curd,Medium,8:00 PM,Vegetables + roti,Medium,Yoga,25 min
+Underweight,maintain,veg,male,student,Friday,8:00 AM,Upma,Medium,1:00 PM,Rice + dal,Medium,8:00 PM,Chapati + sabzi,Medium,Light cardio,25 min
+Underweight,maintain,veg,male,student,Saturday,9:00 AM,Dosa + chutney,Medium,2:00 PM,Vegetable pulao,Medium,8:30 PM,Light dinner,Medium,Outdoor games,30 min
+Underweight,maintain,veg,male,student,Sunday,9:30 AM,Paratha + curd,Medium,2:30 PM,Home veg meal,Medium,8:30 PM,Soup + toast,Medium,Leisure walk,20 min
+
+# -------- NORMAL (MAINTAIN) NON-VEG MALE REGULAR --------
+Normal,maintain,non-veg,male,regular,Monday,8:00 AM,Egg omelette + toast,Medium,1:00 PM,Chicken curry + rice,Medium,8:00 PM,Grilled chicken + vegetables,Medium,Brisk walking,35 min
+Normal,maintain,non-veg,male,regular,Tuesday,8:00 AM,Boiled eggs + fruit,Medium,1:00 PM,Fish curry + rice,Medium,8:00 PM,Chicken stir fry,Medium,Cycling,35 min
+Normal,maintain,non-veg,male,regular,Wednesday,8:00 AM,Egg bhurji + roti,Medium,1:00 PM,Chicken biryani (controlled),Medium,8:00 PM,Grilled fish,Medium,Jogging,40 min
+Normal,maintain,non-veg,male,regular,Thursday,8:00 AM,Omelette + vegetables,Medium,1:00 PM,Chicken dal rice,Medium,8:00 PM,Boiled eggs + salad,Medium,Walking,30 min
+Normal,maintain,non-veg,male,regular,Friday,8:00 AM,Egg sandwich,Medium,1:00 PM,Fish + rice,Medium,8:00 PM,Chicken soup,Medium,Yoga,30 min
+Normal,maintain,non-veg,male,regular,Saturday,9:00 AM,Masala omelette,Medium,2:00 PM,Chicken pulao,Medium,8:30 PM,Grilled chicken salad,Medium,Outdoor sports,40 min
+Normal,maintain,non-veg,male,regular,Sunday,9:30 AM,Boiled eggs + toast,Medium,2:30 PM,Home-style chicken meal,Medium,8:30 PM,Light fish curry,Medium,Leisure walk,30 min
